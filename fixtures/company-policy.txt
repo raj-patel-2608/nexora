@@ -1,0 +1,5 @@
+NEXORA CORPORATE ACCEPTABLE USE & DOCUMENT RETENTION POLICY (v2.4)
+
+1. All vendor invoices must be archived in the Document Center within 14 business days.
+2. Partner API keys must be rotated quarterly by an authorized Administrator.
+3. Customer refund approvals above $500 require Support Agent or Administrator sign-off.

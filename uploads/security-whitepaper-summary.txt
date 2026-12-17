@@ -1,0 +1,2 @@
+NEXORA Platform Architecture Overview
+Encrypted storage, role-based access, and audit logging across all modules.

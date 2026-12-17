@@ -1,0 +1,4 @@
+Vendor Onboarding Guide
+1. Submit W-9 and Business License.
+2. Configure webhook endpoint in Integrations.
+3. Confirm billing contact.

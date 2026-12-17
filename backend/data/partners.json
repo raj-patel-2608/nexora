@@ -1,0 +1,40 @@
+[
+  {
+    "id": "prt-01",
+    "name": "NorthStar Logistics",
+    "category": "Shipping",
+    "tier": "public",
+    "region": "North America",
+    "status": "active",
+    "endpoint": "https://logistics.northstar.example/api"
+  },
+  {
+    "id": "prt-02",
+    "name": "CloudLedger Accounting",
+    "category": "Finance",
+    "tier": "public",
+    "region": "Global",
+    "status": "active",
+    "endpoint": "https://api.cloudledger.example/v2"
+  },
+  {
+    "id": "prt-03",
+    "name": "Aegis Vault Escrow",
+    "category": "Settlement",
+    "tier": "internal",
+    "region": "US-East",
+    "status": "restricted",
+    "endpoint": "http://127.0.0.1:3000/internal-api/metadata",
+    "partnerSecret": "prt_sec_aegis_882190"
+  },
+  {
+    "id": "prt-04",
+    "name": "Meridian Data Clearinghouse",
+    "category": "Analytics",
+    "tier": "internal",
+    "region": "EU-Central",
+    "status": "restricted",
+    "endpoint": "http://127.0.0.1:3000/internal-api/secrets",
+    "partnerSecret": "prt_sec_meridian_441029"
+  }
+]

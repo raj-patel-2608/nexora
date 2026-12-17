@@ -1,0 +1,2 @@
+NEXORA Legacy Migration Notes
+Deprecated v1 endpoints scheduled for Q2 retirement.

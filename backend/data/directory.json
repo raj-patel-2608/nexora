@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dir-101",
+    "cn": "Elena Vance",
+    "uid": "evance",
+    "mail": "elena.vance@nexora-corp.local",
+    "department": "Executive",
+    "title": "Chief Executive Officer",
+    "phone": "+1-555-0101",
+    "objectClass": "person",
+    "visibility": "restricted",
+    "internalExtension": "9001"
+  },
+  {
+    "id": "dir-102",
+    "cn": "Marcus Sterling",
+    "uid": "msterling",
+    "mail": "admin@nexora-corp.local",
+    "department": "IT Operations",
+    "title": "Platform Administrator",
+    "phone": "+1-555-0102",
+    "objectClass": "person",
+    "visibility": "public",
+    "internalExtension": "4100"
+  },
+  {
+    "id": "dir-103",
+    "cn": "Sophia Chen",
+    "uid": "schen",
+    "mail": "support@nexora-corp.local",
+    "department": "Customer Success",
+    "title": "Senior Support Agent",
+    "phone": "+1-555-0103",
+    "objectClass": "person",
+    "visibility": "public",
+    "internalExtension": "3205"
+  },
+  {
+    "id": "dir-104",
+    "cn": "David Miller",
+    "uid": "dmiller",
+    "mail": "david.miller@nexora-corp.local",
+    "department": "Finance",
+    "title": "Controller",
+    "phone": "+1-555-0104",
+    "objectClass": "person",
+    "visibility": "restricted",
+    "internalExtension": "8842"
+  },
+  {
+    "id": "dir-105",
+    "cn": "SVC Payroll Sync",
+    "uid": "svc_payroll",
+    "mail": "svc-payroll@nexora-corp.local",
+    "department": "Automation",
+    "title": "Service Account",
+    "phone": "N/A",
+    "objectClass": "serviceAccount",
+    "visibility": "restricted",
+    "internalExtension": "9999"
+  }
+]

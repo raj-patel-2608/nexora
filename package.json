@@ -1,0 +1,19 @@
+{
+  "name": "nexora-business-suite",
+  "version": "1.0.0",
+  "description": "NEXORA Business Suite - Commerce, User Management, Document Center & Integration Platform",
+  "private": true,
+  "scripts": {
+    "start": "node --no-warnings backend/server.js",
+    "dev": "node --no-warnings --watch backend/server.js",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:all": "npm install && npm --prefix frontend install",
+    "reset-db": "node --no-warnings backend/reset-db.js",
+    "test:vulns": "node --no-warnings backend/test-vulns.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

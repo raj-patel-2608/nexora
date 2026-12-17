@@ -1,0 +1,2 @@
+Standard Data Processing Addendum (DPA)
+Version 3.1 - Applicable to EU-Central enterprise tenants.

@@ -1,0 +1,4 @@
+NEXORA Q3 Procurement Summary
+Total Purchase Orders: 42
+Approved Vendors: 18
+Status: Finalized
