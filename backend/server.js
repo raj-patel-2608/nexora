@@ -95,14 +95,32 @@ if (!fs.existsSync(uploadsDir)) {
 }
 app.use('/uploads', express.static(uploadsDir));
 
-// Serve built React frontend
+// Serve built React frontend only for known SPA routes (so unknown paths return 404)
+const SPA_ROUTES = [
+  '/',
+  '/login',
+  '/register',
+  '/forgot-password',
+  '/products',
+  '/products/:id',
+  '/cart',
+  '/orders',
+  '/profile',
+  '/directory',
+  '/documents',
+  '/integrations',
+  '/support',
+  '/inventory',
+  '/subscriptions',
+  '/employees',
+  '/admin',
+  '/admin/audit-logs',
+];
+
 const frontendDist = path.join(__dirname, '..', 'frontend', 'dist');
 if (fs.existsSync(frontendDist)) {
   app.use(express.static(frontendDist));
-  app.get('*', (req, res, next) => {
-    if (req.path.startsWith('/api/') || req.path.startsWith('/internal-api/') || req.path.startsWith('/uploads/')) {
-      return next();
-    }
+  app.get(SPA_ROUTES, (req, res) => {
     res.sendFile(path.join(frontendDist, 'index.html'));
   });
 }

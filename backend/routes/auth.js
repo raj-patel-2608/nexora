@@ -25,7 +25,7 @@ function sanitizeUser(u) {
 }
 
 router.post('/register', (req, res) => {
-  const { username, email, password, full_name } = req.body || {};
+  const { username, email, password, full_name, rememberMe } = req.body || {};
   if (!username || !email || !password || !full_name) {
     return res.status(400).json({ error: 'All fields are required' });
   }
